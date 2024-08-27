@@ -1,8 +1,9 @@
 ## ntfy
 
-### About/Usage
+### Usage
 
 ![ntfy node](../images/ntfy.png)
+
 Used to send a notification as an image passes through it. Place after a VAE decode node.
 
 ### Params
