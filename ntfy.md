@@ -1,6 +1,6 @@
-### Usage
+![ntfy node](https://github.com/boredofnames/ComfyUI-ntfy/blob/master/images/ntfy.png)
 
-![ntfy node](../images/ntfy.png)
+### Usage
 
 Used to send a notification as an image passes through it. Place after a VAE decode node.
 
