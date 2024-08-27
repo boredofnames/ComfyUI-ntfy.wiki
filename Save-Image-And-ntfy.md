@@ -1,12 +1,10 @@
-## Save Image and ntfy
-
 ### Usage
 
 ![SaveImageAndNtfy node](images/saveimageandntfy.png)
 
 Replaces standard Save Image node and adds ntfy. Place where you'd normally put Save Image.
 
-### Params
+### Inputs
 - Filename Prefix
   - Prefix used in the filename
 - ntfy
