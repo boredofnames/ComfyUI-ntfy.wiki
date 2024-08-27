@@ -1,6 +1,6 @@
-### Usage
+![SaveImageAndNtfy node](https://github.com/boredofnames/ComfyUI-ntfy/blob/master/images/saveimageandntfy.png)
 
-![SaveImageAndNtfy node](images/saveimageandntfy.png)
+### Usage
 
 Replaces standard Save Image node and adds ntfy. Place where you'd normally put Save Image.
 
